@@ -1,6 +1,24 @@
 {
   "past": [
     {
+      "id": 2330,
+      "name": "The 12.12 Meetup - PyDelhi x ILUG-D x Rust Delhi x Elixir Delhi",
+      "slug": "the-12-12-meetup-pydelhi-x-ilug-d-x-rust-delhi-x-elixir-delhi",
+      "kommunity_slug": "pydelhi",
+      "start_time": "2026-12-12T10:00:00.000+05:30",
+      "end_time": "2026-12-12T15:00:00.000+05:30",
+      "event_locations": [
+        {
+          "name": "CSDS",
+          "map_link": "https://maps.app.goo.gl/9hhNw9uotrJs6pkXA"
+        }
+      ],
+      "header_image": {
+        "url": "https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBM2haQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8207206f592515a92bef170344fcd3463eadf1c2/com_29c62a93aba9b18d_20261117141803.png"
+      },
+      "header_image_path": "https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBM2haQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8207206f592515a92bef170344fcd3463eadf1c2/com_29c62a93aba9b18d_20261117141803.png"
+    },
+    {
       "id": 2270,
       "name": "Software Internals Meetup #1 - Redis & Kubernetes",
       "slug": "software-internals-meetup-1-redis-kubernetes",
